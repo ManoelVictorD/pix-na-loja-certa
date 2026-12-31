@@ -1,0 +1,28 @@
+{
+  "nome": "pix-na-loja-certa",
+  "tipo_interface": "Web/PWA",
+  "secoes": [
+    "topo-recibo",
+    "formulario",
+    "veredito",
+    "rodape"
+  ],
+  "header_nav": "topo-simples",
+  "cards": {
+    "geometria": "coluna-unica-recibo",
+    "raio": "4px",
+    "sombra": "nenhuma",
+    "colunas": 1
+  },
+  "tipografia": {
+    "display": "Georgia",
+    "corpo": "Verdana",
+    "escala": "1.2"
+  },
+  "espacamento": {
+    "ritmo": "16px",
+    "container": "1180px"
+  },
+  "grafico": "barra-nota",
+  "rolagem": "pagina-curta"
+}

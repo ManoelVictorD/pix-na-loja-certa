@@ -1,0 +1,5 @@
+# Pix na Loja Certa
+
+Confira loja, domínio, preço, CNPJ e recebedor do Pix antes de pagar: veredito local com sinais letra a letra e caminho seguro de compra.
+
+Fonte do caso: BioCatch via Novo Dia Notícias, dezembro/2026; análise de mercado de 22/12/2026. Demonstração: https://manoelvictord.github.io/pix-na-loja-certa/ Código: https://github.com/ManoelVictorD/pix-na-loja-certa
