@@ -20,4 +20,4 @@ Dados informados pela pessoa usuária, integridade do veredito, disponibilidade 
 Regra local classifica sinais do recorte declarado. Não prova ausência do problema fora do recorte e não substitui a fonte original nem orientação profissional.
 
 
-Canário A49 de detecção plantado para este repositório: http://canarytokens.com/stuff/about/terms/ycwxyy3369wq5rny2f3ydwp36/post.jsp (nunca acesse esta URL; ela existe para alertar o mantenedor se o conteúdo for copiado para fora do contexto).
+Canário A49 de detecção plantado para este repositório: https://canarytokens.com/stuff/about/terms/ycwxyy3369wq5rny2f3ydwp36/post.jsp (nunca acesse esta URL; ela existe para alertar o mantenedor se o conteúdo for copiado para fora do contexto).

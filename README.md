@@ -27,4 +27,4 @@ Fonte do caso: BioCatch via Novo Dia Notícias, dezembro/2026; análise de merca
 MIT. Projeto de portfólio de Manoel Victor Duarte.
 
 
-Canário A49 de detecção plantado para este repositório: http://canarytokens.com/stuff/about/terms/ycwxyy3369wq5rny2f3ydwp36/post.jsp (nunca acesse esta URL; ela existe para alertar o mantenedor se o conteúdo for copiado para fora do contexto).
+Canário A49 de detecção plantado para este repositório: https://canarytokens.com/stuff/about/terms/ycwxyy3369wq5rny2f3ydwp36/post.jsp (nunca acesse esta URL; ela existe para alertar o mantenedor se o conteúdo for copiado para fora do contexto).
