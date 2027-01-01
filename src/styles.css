@@ -63,3 +63,12 @@ a{color:var(--primary)}
 .layout-estrada .topo{border-bottom:14px dashed var(--accent)}
 @media (max-width:640px){.bloco{padding:var(--s2)}.barra-linha{grid-template-columns:1fr}.nota{font-size:2.4rem}table{font-size:0.82rem}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+
+@media (forced-colors: active) {
+  /* Cores forcadas do sistema: estado e foco nunca so por cor propria. */
+  .classificacao,.kpi,.achados li { border: 1px solid CanvasText; forced-color-adjust: none; background: Canvas; color: CanvasText; }
+  a { color: LinkText; }
+  button, input, select, textarea { border: 1px solid ButtonText; background: ButtonFace; color: ButtonText; }
+  :focus-visible { outline: 3px solid Highlight; outline-offset: 2px; }
+  [aria-selected="true"], [aria-current] { outline: 2px solid Highlight; }
+}

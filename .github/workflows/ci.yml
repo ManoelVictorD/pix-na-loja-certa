@@ -45,6 +45,8 @@ jobs:
           node-version: "24.24.0"
       - run: npm run fuzz
       - run: npm run mutation
+      - name: Injeção de falha de rede (A132)
+        run: python3 scripts/falha-rede-check.py
   gate-visual:
     name: Gate visual (axe + regressao visual + matriz)
     runs-on: ubuntu-latest
